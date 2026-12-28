@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="高数复习（专升本版本）：175 道题，含答案、详细解析、做题思路与同类题型规律，配套 163 篇知识点讲解笔记。">
+  <meta name="theme-color" id="theme-color-meta" content="#f6f2e9">
+  <title>高数复习（专升本版本）</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+  <link rel="preload" as="image" href="AI角色/q-hero-idle.webp">
+  <link rel="preload" as="image" href="AI角色/q-monster-idle.webp">
+  <script>
+    (function () {
+      var host = location.hostname;
+      var online = location.protocol === 'https:' && host === 'y695761399-debug.github.io';
+      var commit = '@@GAOSHU_COMMIT@@';
+      var ver = '20261228-split';
+      window.__GAOSHU_VER__ = ver;
+      window.__GAOSHU_BASE__ = online
+        ? 'https://cdn.jsdelivr.net/gh/y695761399-debug/gaoshu-zhuanshengben@' + commit + '/'
+        : '';
+      window.__GAOSHU_USE_FALLBACK__ = false;
+      window.__addCss = function (href) {
+        var base = window.__GAOSHU_BASE__ || '';
+        var l = document.createElement('link');
+        l.rel = 'stylesheet';
+        l.href = base + href;
+        document.head.appendChild(l);
+        if (base) {
+          var done = false;
+          var timer = setTimeout(function () { fallback(); }, 5000);
+          function fallback() {
+            if (done) return;
+            done = true;
+            window.__GAOSHU_USE_FALLBACK__ = true;
+            var l2 = document.createElement('link');
+            l2.rel = 'stylesheet';
+            l2.href = href;
+            document.head.appendChild(l2);
+          }
+          l.onerror = fallback;
+          l.onload = function () { done = true; clearTimeout(timer); };
+        }
+      };
+      window.__addCss('vendor/katex/katex.min.css?v=' + ver);
+      window.__addCss('style.css?v=' + ver);
+      window.__addCss('theme-f.css?v=' + ver);
+      window.__addCss('theme-plus.css?v=' + ver);
+      // 首屏脚本提前预载，避免加载器串行等待造成的多轮往返
+      (function () {
+        var base = window.__GAOSHU_BASE__ || '';
+        [
+          'data.js', 'public_data.js', 'storage.js', 'app.js', 'app-views.js', 'app-sidebar.js', 'app-notes.js',
+          'app-exam.js', 'app-upload.js', 'app-collect.js', 'app-theme.js', 'app-ai.js', 'app-ui.js',
+          'app-plus.js', 'study-v2.js', 'app-main.js'
+        ].forEach(function (file) {
+          var l = document.createElement('link');
+          l.rel = 'preload';
+          l.as = 'script';
+          l.href = base + file + '?v=' + ver;
+          document.head.appendChild(l);
+        });
+      })();
+    })();
+  </script>
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('gaoshu_theme_prefs_v1');
+        var p = raw ? JSON.parse(raw) : null;
+        p = (p && typeof p === 'object') ? p : {};
+        var mode = (p.mode === 'auto' || p.mode === 'day' || p.mode === 'eye') ? p.mode : 'auto';
+        var warmth = (p.warmth === 'soft' || p.warmth === 'warm' || p.warmth === 'deep') ? p.warmth : 'warm';
+        var dim = (p.dim === 'standard' || p.dim === 'dark' || p.dim === 'darker') ? p.dim : 'standard';
+        var systemDark = p.systemDark !== false;
+        var h = new Date().getHours();
+        var night = h >= 19 || h < 7;
+        var sys = !!(window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        var eye = mode === 'eye' || (mode === 'auto' && (night || (systemDark && sys)));
+        var root = document.documentElement;
+        root.setAttribute('data-theme-mode', mode);
+        root.setAttribute('data-eye', eye ? 'on' : 'off');
+        root.setAttribute('data-eye-warmth', warmth);
+        root.setAttribute('data-eye-dim', dim);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="展开或收起站内目录" aria-expanded="true">☰ 目录</button>
+        <a class="brand" href="#/home" aria-label="高数复习（专升本版本）首页">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44" preserveAspectRatio="none" role="img" aria-label="逢考必过秘籍书"><path d="M8 9.5C8 8.1 9.1 7 10.5 7H20c1.7 0 3 1.3 3 3v26c0-1.7-1.3-3-3-3h-9.5C9.1 33 8 31.9 8 30.5z" fill="#fff7ea" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M36 9.5C36 8.1 34.9 7 33.5 7H24c-1.7 0-3 1.3-3 3v26c0-1.7 1.3-3 3-3h9.5c1.4 0 2.5-1.1 2.5-2.5z" fill="#fff7ea" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M22 10v25" stroke="currentColor" stroke-width="1.4" opacity=".65"/><text x="14.4" y="20.8" text-anchor="middle" font-size="8.6" font-weight="700" fill="#b03a30" font-family="KaiTi, STKaiti, serif">逢考</text><text x="29.6" y="20.8" text-anchor="middle" font-size="8.6" font-weight="700" fill="#b03a30" font-family="KaiTi, STKaiti, serif">必过</text><path d="M12 27h5M27 27h5" stroke="#b03a30" stroke-width="1" opacity=".55" stroke-linecap="round"/><path d="M12 30h5M27 30h5" stroke="#b03a30" stroke-width="1" opacity=".4" stroke-linecap="round"/></svg></span>
+          <span class="brand-name">高数复习</span>
+          <span class="brand-seal">专升本版本</span>
+        </a>
+        <button type="button" class="theme-toggle" id="theme-settings-toggle" aria-label="打开护眼与外观设置" aria-expanded="false" aria-controls="theme-panel" title="护眼与外观">
+          <span class="theme-toggle-icon" id="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-text">护眼</span>
+        </button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="主导航">
+        <a class="home-back-btn" href="#/home" aria-label="返回首页"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10.7V19h11v-8.3"/></svg>返回首页</a>
+        <a href="#/questions" data-nav="questions">题库</a>
+        <a href="#/review" data-nav="review">今日复习</a>
+        <div class="nav-path-group" id="nav-path-group" hidden>
+          <button type="button" class="nav-path-toggle" id="nav-path-toggle" aria-haspopup="true" aria-expanded="false" aria-label="当前位置与章节入口">
+            <span class="nav-path-kicker">当前位置</span><span class="nav-path-text" id="nav-path-text"></span><span class="nav-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-path-menu" id="nav-path-menu" role="menu" aria-label="当前位置与章节入口"></div>
+        </div>
+        <div class="nav-group" data-nav-group="knowledge">
+          <button type="button" class="nav-group-toggle" data-nav-toggle="knowledge" aria-haspopup="true" aria-expanded="false">知识梳理<span class="nav-chevron" aria-hidden="true">▾</span></button>
+          <div class="nav-group-menu" role="menu" aria-label="知识梳理">
+            <a href="#/notes" data-nav="notes" role="menuitem">知识点笔记</a>
+            <a href="#/rules" data-nav="rules" role="menuitem">同类题型规律</a>
+            <a href="#/graph" data-nav="graph" role="menuitem">知识图谱</a>
+          </div>
+        </div>
+        <div class="nav-group" data-nav-group="practice">
+          <button type="button" class="nav-group-toggle" data-nav-toggle="practice" aria-haspopup="true" aria-expanded="false">练一练<span class="nav-chevron" aria-hidden="true">▾</span></button>
+          <div class="nav-group-menu" role="menu" aria-label="练一练">
+            <a href="#/exam" data-nav="exam" role="menuitem">模拟考试</a>
+            <a href="#/quiz" data-nav="quiz" role="menuitem">随机练习</a>
+            <a href="#/game" data-nav="game" role="menuitem">游戏乐园</a>
+          </div>
+        </div>
+        <div class="nav-group" data-nav-group="question">
+          <button type="button" class="nav-group-toggle" data-nav-toggle="question" aria-haspopup="true" aria-expanded="false">我的题匣<span class="nav-chevron" aria-hidden="true">▾</span></button>
+          <div class="nav-group-menu" role="menu" aria-label="我的题匣">
+            <a href="#/wrong" data-nav="wrong" role="menuitem">错题集</a>
+            <a href="#/paper" data-nav="paper" role="menuitem">纸质笔记</a>
+            <a href="#/submit" data-nav="submit" role="menuitem">上传</a>
+          </div>
+        </div>
+        <button type="button" class="note-toggle" id="note-drawer-toggle" aria-label="打开我的笔记" aria-expanded="false">✎ 我的笔记<span class="note-count" id="note-count">0</span></button>
+      </nav>
+    </div>
+    <div class="theme-panel" id="theme-panel" hidden tabindex="-1" role="dialog" aria-label="护眼与外观设置">
+      <div class="theme-panel-head">
+        <div>
+          <strong class="theme-panel-title">护眼与外观</strong>
+          <div class="theme-panel-sub">自动按时间切换，也可以手动选择；设置保存在本机浏览器。</div>
+        </div>
+        <button type="button" class="theme-panel-close" id="theme-panel-close" aria-label="关闭护眼设置">×</button>
+      </div>
+      <div class="theme-field">
+        <div class="theme-field-label"><span>显示模式</span><span class="theme-field-note">自动 / 白天 / 护眼</span></div>
+        <div class="theme-options" role="group" aria-label="显示模式">
+          <button type="button" class="theme-option" data-theme-mode="auto" aria-pressed="true">自动</button>
+          <button type="button" class="theme-option" data-theme-mode="day" aria-pressed="false">白天</button>
+          <button type="button" class="theme-option" data-theme-mode="eye" aria-pressed="false">护眼</button>
+        </div>
+      </div>
+      <label class="theme-switch" for="theme-system-dark">
+        <input type="checkbox" id="theme-system-dark" checked>
+        <span>自动模式下跟随系统深色模式</span>
+      </label>
+      <div class="theme-field">
+        <div class="theme-field-label"><span>护眼色温</span><span class="theme-field-note">护眼生效时应用</span></div>
+        <div class="theme-options" role="group" aria-label="护眼色温">
+          <button type="button" class="theme-option" data-theme-warmth="soft" aria-pressed="false">柔和</button>
+          <button type="button" class="theme-option" data-theme-warmth="warm" aria-pressed="true">暖黄</button>
+          <button type="button" class="theme-option" data-theme-warmth="deep" aria-pressed="false">深暖</button>
+        </div>
+      </div>
+      <div class="theme-field">
+        <div class="theme-field-label"><span>夜间亮度</span><span class="theme-field-note">按需调暗</span></div>
+        <div class="theme-options" role="group" aria-label="夜间亮度">
+          <button type="button" class="theme-option" data-theme-dim="standard" aria-pressed="true">标准</button>
+          <button type="button" class="theme-option" data-theme-dim="dark" aria-pressed="false">稍暗</button>
+          <button type="button" class="theme-option" data-theme-dim="darker" aria-pressed="false">更暗</button>
+        </div>
+      </div>
+      <div class="theme-status" id="theme-status-text">自动 · 当前为白天，正常显示</div>
+      <p class="theme-hint">自动时段：19:00–次日 7:00。护眼色温与亮度只在护眼生效时应用；设置保存在本机浏览器。</p>
+      <button type="button" class="btn theme-reset" id="theme-reset">恢复默认设置</button>
+    </div>
+  </header>
+
+  <div id="theme-shade" aria-hidden="true"></div>
+
+  <div class="site-body">
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <aside class="sidebar" id="sidebar" aria-label="站内目录"></aside>
+    <main id="app" class="container" tabindex="-1">
+      <div class="empty-state"><strong>正在加载题库…</strong>首次打开需要下载题目数据，请稍候片刻。</div>
+    </main>
+  </div>
+
+  <div class="mobile-resume-bar" id="mobile-resume-bar" hidden></div>
+
+  <div class="note-overlay" id="note-overlay"></div>
+  <aside class="note-drawer" id="note-drawer" aria-label="我的笔记" aria-hidden="true">
+    <div class="note-drawer-head">
+      <div class="note-drawer-title">
+        <strong>我的笔记</strong>
+        <span class="note-drawer-sub" id="note-ctx-label">通用笔记</span>
+      </div>
+      <button type="button" class="note-close" id="note-close" aria-label="关闭笔记栏">×</button>
+    </div>
+    <div class="note-editor-wrap">
+      <label class="note-field-label" for="note-text">本页笔记 <span class="note-hint">自动保存到本机浏览器</span></label>
+      <textarea id="note-text" class="note-textarea" placeholder="记录这道题的易错点、自己的思路，或老师强调的地方……"></textarea>
+      <div class="note-editor-foot">
+        <span id="note-status" class="note-status"></span>
+        <button type="button" class="btn note-clear" id="note-clear">清空本页</button>
+      </div>
+    </div>
+    <div class="note-list-head">
+      <strong>全部笔记</strong>
+      <span class="note-total" id="note-total-label"></span>
+    </div>
+    <input id="note-search" class="note-search" type="search" placeholder="搜索我的笔记……" aria-label="搜索我的笔记">
+    <div id="note-list" class="note-list"></div>
+    <div class="note-drawer-foot">
+      <button type="button" class="btn" id="note-export">导出备份</button>
+      <button type="button" class="btn" id="note-import-btn">导入备份</button>
+      <input type="file" id="note-import" accept="application/json,.json" hidden>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>高数复习（专升本版本） · 高职高专 / 专升本</p>
+      <p>题目、答案、解析与题型规律来自本地知识库；知识点笔记源自《高等数学总结》与上学期内容补充。</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="container">
+      <div class="empty-state">
+        <strong>需要启用 JavaScript</strong>
+        本页面为静态网页，搜索、筛选与答案展开功能需要浏览器启用 JavaScript 后使用。
+      </div>
+    </div>
+  </noscript>
+
+  <script>
+    (function () {
+      var ver = window.__GAOSHU_VER__ || 'dev';
+      function load(src) {
+        return new Promise(function (resolve) {
+          var cdn = window.__GAOSHU_BASE__ || '';
+          var useFallback = !!window.__GAOSHU_USE_FALLBACK__;
+          var bases = !cdn ? [''] : (useFallback ? ['', cdn] : [cdn, '']);
+          var idx = 0;
+          function tryNext() {
+            if (idx >= bases.length) { resolve(false); return; }
+            var base = bases[idx++];
+            var s = document.createElement('script');
+            var done = false;
+            var timer = setTimeout(function () {
+              if (done) return; done = true; s.onload = s.onerror = null;
+              if (base) window.__GAOSHU_USE_FALLBACK__ = true;
+              tryNext();
+            }, 5000);
+            s.onload = function () {
+              if (done) return; done = true; clearTimeout(timer);
+              if (base === '') window.__GAOSHU_USE_FALLBACK__ = true;
+              resolve(true);
+            };
+            s.onerror = function () {
+              if (done) return; done = true; clearTimeout(timer); s.onload = s.onerror = null;
+              if (base) window.__GAOSHU_USE_FALLBACK__ = true;
+              tryNext();
+            };
+            s.src = base + src;
+            document.body.appendChild(s);
+          }
+          tryNext();
+        });
+      }
+      var coreFiles = ['data.js', 'public_data.js', 'storage.js'];
+      var parallelFiles = [
+        'app.js', 'app-views.js', 'app-sidebar.js', 'app-notes.js',
+        'app-exam.js', 'app-upload.js', 'app-collect.js', 'app-theme.js', 'app-ai.js', 'app-ui.js',
+        'app-plus.js', 'study-v2.js'
+      ];
+      Promise.all(coreFiles.map(function (file) { return load(file + '?v=' + ver); })).then(function (coreOk) {
+        if (!coreOk[0]) {
+          document.getElementById('app').innerHTML = '<div class="empty-state"><strong>数据加载失败</strong>请检查网络后刷新页面。</div>';
+          return;
+        }
+        if (!coreOk[1]) {
+          document.getElementById('app').innerHTML = '<div class="empty-state"><strong>存储模块加载失败</strong>请检查网络后刷新页面。</div>';
+          return;
+        }
+        // 模块之间只定义函数、互不立即调用，可以并行下载；主入口最后加载并启动。
+        return Promise.all(parallelFiles.map(function (file) { return load(file + '?v=' + ver); })).then(function (parallelOk) {
+          if (parallelOk.indexOf(false) >= 0) {
+            document.getElementById('app').innerHTML = '<div class="empty-state"><strong>页面模块加载失败</strong>请检查网络后刷新页面重试。</div>';
+            return;
+          }
+          return load('app-main.js?v=' + ver).then(function (ok) {
+            if (!ok) {
+              document.getElementById('app').innerHTML = '<div class="empty-state"><strong>页面模块加载失败</strong>请检查网络后刷新页面重试。</div>';
+            }
+          });
+        });
+      });
+      if ('serviceWorker' in navigator && location.protocol === 'https:' && location.hostname === 'y695761399-debug.github.io') {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('sw.js?v=' + ver, { updateViaCache: 'none' }).catch(function () {});
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
